@@ -34,3 +34,6 @@
 .cohort-total{display:flex;align-items:center;gap:12px}.cohort-total strong{font:400 40px "Libre Baskerville",Georgia,serif;color:var(--green)}.cohort-total span{font-size:12px;color:var(--muted);max-width:105px;line-height:1.4}
 .region-bars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:36px;row-gap:19px}.region-bar-top{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px}.region-bar-top strong{font-size:15px;white-space:nowrap}.region-bar-top small{font-size:11px;font-weight:400;color:var(--muted)}.region-track{margin-top:8px;height:9px;background:#e7f0eb;border-radius:99px;overflow:hidden}.region-track span{display:block;height:100%;background:#257c70;border-radius:99px}.cohort-method{color:var(--muted);font-size:12px;margin:18px 0 0}
 @media(max-width:700px){.region-bars{grid-template-columns:1fr}.cohort-2025{padding:19px}.cohort-stat-head{align-items:flex-start}.cohort-total strong{font-size:31px}}
+
+/* Participant counts by cohort. */
+.cohort-counts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 9px}.cohort-counts dt{font-size:12px;color:var(--muted)}.cohort-counts dd{margin:0;font:400 32px "Libre Baskerville",Georgia,serif;color:#1c6559}
