@@ -146,10 +146,15 @@
       <div class="container">
         <div class="section-head">
           <div><div class="eyebrow" data-i18n="mentorKicker">COHORT BY COHORT</div><h2 data-i18n="mentorArchiveTitle">Research mentors.</h2></div>
-          <p data-i18n="mentorArchiveLead">Mentors vary by cohort. This is the 2026 research mentor team.</p>
+          <p data-i18n="mentorArchiveLead">Mentors vary by cohort. Select a year to view the corresponding team.</p>
         </div>
-        <div class="mentor-heading"><h3 class="minor-heading" data-i18n="mentorYear">2026 Cohort</h3><span data-i18n="mentorCount">12 mentors</span></div>
-        <div id="mentor-grid" class="mentor-grid" aria-label="2026 research mentors"></div>
+        <div class="year-tabs" role="group" aria-label="Select mentor cohort">
+          <button type="button" data-mentor-year="2024" aria-pressed="false">2024</button>
+          <button type="button" data-mentor-year="2026" aria-pressed="true">2026</button>
+        </div>
+        <div class="mentor-heading"><h3 class="minor-heading" id="mentor-year-heading">2026 Cohort</h3><span id="mentor-count">12 mentors</span></div>
+        <div id="mentor-grid" class="mentor-grid" aria-live="polite" aria-label="Research mentors by cohort"></div>
+        <p class="mentor-note" id="mentor-cohort-note"></p>
       </div>
     </section>
 
