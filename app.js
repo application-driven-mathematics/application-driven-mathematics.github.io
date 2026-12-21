@@ -13,7 +13,7 @@ sourcesTitle:"Historical announcements",
 sourcesNote:"These notices describe past editions and should not be read as current admission calls.",
 announcement2024:"2024 program announcement (VINIF) ↗",
 announcement2025:"2025 program announcement (VINIF) ↗",
-diversityNote:"Gender, home-region, university and academic-background statistics will be shown by cohort when verified.",mentorYear:"2026 Cohort",mentorInstitute:"New Jersey Institute of Technology (NJIT), USA",mentorInterests:"Machine learning theory, reinforcement learning, responsible AI",mentorProfile:"Academic webpage ↗",mentorCount:"{count} mentors",mentorListed:"{count} listed mentors",mentorNote2024:"The 2024 program announcement lists these five professors and notes that other researchers also participated. Affiliations reflect 2024.",mentorNote2026:"2026 mentor roster provided by ADM.",mentorNote:"Only one 2026 mentor has been independently verified so far; the full roster will be added after confirmation.",footerLine:"Learning. Research. Discovery.",draftNote:"Website draft under review",
+diversityNote:"Gender, home-region, university and academic-background statistics will be shown by cohort when verified.",mentorYear:"2026 Cohort",mentorInstitute:"New Jersey Institute of Technology (NJIT), USA",mentorInterests:"Machine learning theory, reinforcement learning, responsible AI",mentorProfile:"Academic webpage ↗",mentorCount:"{count} mentors",mentorListed:"{count} listed mentors",mentorNote2024:"The 2024 program announcement lists these five professors and notes that other researchers also participated. Affiliations reflect 2024.",mentorNote2025:"These seven professors are named in the VINIF announcement for the 2025 edition; the announcement does not establish individual research-mentoring assignments. Affiliations reflect 2025.",mentorNote2026:"2026 mentor roster provided by ADM.",mentorNote:"Only one 2026 mentor has been independently verified so far; the full roster will be added after confirmation.",footerLine:"Learning. Research. Discovery.",draftNote:"Website draft under review",
 courseLabel:"ANNOUNCED SUBJECT AREA",courseDesc:"Part of the advertised ADM summer-school curriculum; detailed syllabus and instructor information to be verified.",coursePending:"2026 course archive in preparation",coursePendingDesc:"Course titles, instructors and learning materials will be added after confirmation.",pageTitle:"Application Driven Mathematics | ADM"
 },
 vi:{
@@ -29,7 +29,7 @@ sourcesTitle:"Thông báo các khóa trước",
 sourcesNote:"Các thông báo này mô tả những khóa đã kết thúc, không phải lời mời tuyển sinh hiện tại.",
 announcement2024:"Thông báo chương trình năm 2024 (VINIF) ↗",
 announcement2025:"Thông báo chương trình năm 2025 (VINIF) ↗",
-diversityNote:"Số liệu tổng hợp về giới tính, vùng miền, trường đại học và ngành học sẽ được công bố theo khóa sau khi xác minh.",mentorYear:"Khóa 2026",mentorInstitute:"Viện Công nghệ New Jersey (NJIT), Hoa Kỳ",mentorInterests:"Lý thuyết học máy, học tăng cường, trí tuệ nhân tạo có trách nhiệm",mentorProfile:"Trang học thuật ↗",mentorCount:"{count} người hướng dẫn",mentorListed:"{count} người hướng dẫn được công bố",mentorNote2024:"Thông báo năm 2024 nêu tên năm giáo sư và cho biết còn có các nhà khoa học khác tham gia. Đơn vị công tác được ghi theo năm 2024.",mentorNote2026:"Danh sách người hướng dẫn năm 2026 do ADM cung cấp.",mentorNote:"Hiện mới xác minh độc lập được một người hướng dẫn của khóa 2026; danh sách đầy đủ sẽ được bổ sung sau khi xác nhận.",footerLine:"Học tập. Nghiên cứu. Khám phá.",draftNote:"Bản nháp website đang được xem xét",
+diversityNote:"Số liệu tổng hợp về giới tính, vùng miền, trường đại học và ngành học sẽ được công bố theo khóa sau khi xác minh.",mentorYear:"Khóa 2026",mentorInstitute:"Viện Công nghệ New Jersey (NJIT), Hoa Kỳ",mentorInterests:"Lý thuyết học máy, học tăng cường, trí tuệ nhân tạo có trách nhiệm",mentorProfile:"Trang học thuật ↗",mentorCount:"{count} người hướng dẫn",mentorListed:"{count} người hướng dẫn được công bố",mentorNote2024:"Thông báo năm 2024 nêu tên năm giáo sư và cho biết còn có các nhà khoa học khác tham gia. Đơn vị công tác được ghi theo năm 2024.",mentorNote2025:"Thông báo khóa 2025 của VINIF nêu tên bảy giáo sư tham gia chương trình; thông báo không nêu rõ phân công hướng dẫn nghiên cứu của từng người. Đơn vị công tác ghi theo năm 2025.",mentorNote2026:"Danh sách người hướng dẫn năm 2026 do ADM cung cấp.",mentorNote:"Hiện mới xác minh độc lập được một người hướng dẫn của khóa 2026; danh sách đầy đủ sẽ được bổ sung sau khi xác nhận.",footerLine:"Học tập. Nghiên cứu. Khám phá.",draftNote:"Bản nháp website đang được xem xét",
 courseLabel:"LĨNH VỰC ĐÃ CÔNG BỐ",courseDesc:"Thuộc các chủ đề đã công bố của chương trình học hè ADM; đề cương chi tiết và giảng viên đang chờ xác minh.",coursePending:"Đang hoàn thiện danh mục khóa học 2026",coursePendingDesc:"Tên khóa học, giảng viên và tài liệu sẽ được thêm sau khi xác nhận.",pageTitle:"Application Driven Mathematics | Toán học định hướng ứng dụng"
 }
 };
@@ -82,6 +82,64 @@ const mentorsByYear = {
     "areaEN": "Additive combinatorics, probability, random matrices",
     "areaVI": "Tổ hợp cộng tính, xác suất, ma trận ngẫu nhiên",
     "url": "https://www.scifac.hku.hk/people/vu-van-ha"
+  }
+],
+  2025: [
+  {
+    "en": "Van H. Vu",
+    "vi": "Vũ Hà Văn",
+    "institution": "Yale University / VINIF / VinBigdata (2025)",
+    "areaEN": "Combinatorics, probability, random matrices",
+    "areaVI": "Tổ hợp, xác suất, ma trận ngẫu nhiên",
+    "url": "https://www.scifac.hku.hk/people/vu-van-ha"
+  },
+  {
+    "en": "Hoi H. Nguyen",
+    "vi": "Nguyễn Hữu Hội",
+    "institution": "The Ohio State University",
+    "areaEN": "Combinatorics, probability, random matrices",
+    "areaVI": "Tổ hợp, xác suất, ma trận ngẫu nhiên",
+    "url": "https://people.math.osu.edu/nguyen.1261/"
+  },
+  {
+    "en": "Tuan Tran",
+    "vi": "Trần Mạnh Tuấn",
+    "institution": "University of Science and Technology of China",
+    "areaEN": "Extremal and probabilistic combinatorics",
+    "areaVI": "Tổ hợp cực trị và tổ hợp xác suất",
+    "url": "https://tuaentran.wixsite.com/homepage"
+  },
+  {
+    "en": "Tan Minh Nguyen",
+    "vi": "Nguyễn Hùng Minh Tân",
+    "institution": "National University of Singapore",
+    "areaEN": "Machine learning and mathematical foundations of AI",
+    "areaVI": "Học máy và nền tảng toán học của AI",
+    "url": "https://tanmnguyen89.github.io/"
+  },
+  {
+    "en": "Nhat Ho",
+    "vi": "Hồ Phạm Minh Nhật",
+    "institution": "The University of Texas at Austin",
+    "areaEN": "Statistics, machine learning and data science",
+    "areaVI": "Thống kê, học máy và khoa học dữ liệu",
+    "url": "https://nhatptnk8912.github.io/"
+  },
+  {
+    "en": "Hung Le",
+    "vi": "Lê Việt Hùng",
+    "institution": "University of Massachusetts Amherst",
+    "areaEN": "Algorithms and graph theory",
+    "areaVI": "Thuật toán và lý thuyết đồ thị",
+    "url": "https://www.cics.umass.edu/about/directory/hung-le"
+  },
+  {
+    "en": "Huy Le Nguyen",
+    "vi": "Nguyễn Lê Huy",
+    "institution": "Northeastern University",
+    "areaEN": "Algorithms, optimization and machine learning",
+    "areaVI": "Thuật toán, tối ưu hóa và học máy",
+    "url": "https://www.khoury.northeastern.edu/~hlnguyen/"
   }
 ],
   2026: [
@@ -193,11 +251,13 @@ function renderMentors() {
   document.getElementById("mentor-year-heading").textContent=
       (isVI?"Khóa ":"Cohort ")+selectedMentorYear;
   document.getElementById("mentor-count").textContent=
-      selectedMentorYear==="2024"
+      selectedMentorYear!=="2026"
       ? translations[currentLang].mentorListed.replace("{count}",String(mentors.length))
       : translations[currentLang].mentorCount.replace("{count}",String(mentors.length));
   document.getElementById("mentor-cohort-note").textContent=
-      selectedMentorYear==="2024"?translations[currentLang].mentorNote2024:translations[currentLang].mentorNote2026;
+      selectedMentorYear==="2024" ? translations[currentLang].mentorNote2024 :
+      selectedMentorYear==="2025" ? translations[currentLang].mentorNote2025 :
+      translations[currentLang].mentorNote2026;
   document.querySelectorAll("[data-mentor-year]").forEach(button=>{
     button.setAttribute("aria-pressed",String(button.dataset.mentorYear===selectedMentorYear));
   });
