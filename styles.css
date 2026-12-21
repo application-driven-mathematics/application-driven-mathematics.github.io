@@ -9,3 +9,17 @@
 .hero-action-links{display:flex;flex-wrap:wrap;gap:12px 25px;align-items:center}
 .hero .camp-source{font-size:12px;font-weight:500;color:#c7ded4}
 @media(max-width:650px){.camp-notice{font-size:10px;letter-spacing:.25px}.hero-action-links{flex-direction:column;align-items:flex-start}.hero .camp-explainer{font-size:13px}}
+
+/* Cohort mentor directory */
+.mentor-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:18px 0 15px}
+.mentor-heading .minor-heading{margin:0}
+.mentor-heading span{font-size:13px;color:var(--muted)}
+.mentor-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.mentor-card{border:1px solid var(--border);border-radius:8px;background:#fff;padding:24px;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.mentor-card h4{font-size:17px;font-weight:400;margin:0 0 5px;line-height:1.45}
+.mentor-card p{font-size:13px;margin:0;color:var(--muted);line-height:1.5}
+.mentor-card .mentor-area{color:#47665f;margin:4px 0 12px}
+.mentor-card a{font-size:12px;font-weight:700;text-decoration:none;margin-top:auto}
+.mentor-card a:hover{text-decoration:underline}
+@media(max-width:850px){.mentor-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.mentor-grid{grid-template-columns:1fr}}
