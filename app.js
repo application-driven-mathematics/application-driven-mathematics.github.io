@@ -13,7 +13,7 @@ sourcesTitle:"Historical announcements",
 sourcesNote:"These notices describe past editions and should not be read as current admission calls.",
 announcement2024:"2024 program announcement (VINIF) ↗",
 announcement2025:"2025 program announcement (VINIF) ↗",
-diversityNote:"Gender, home-region, university and academic-background statistics will be shown by cohort when verified.",mentorNote:"Confirmed mentor rosters will appear here by cohort year.",footerLine:"Learning. Research. Discovery.",draftNote:"Website draft under review",
+diversityNote:"Gender, home-region, university and academic-background statistics will be shown by cohort when verified.",mentorYear:"2026 COHORT · VERIFIED SO FAR",mentorInstitute:"New Jersey Institute of Technology (NJIT), USA",mentorInterests:"Machine learning theory, reinforcement learning, responsible AI",mentorProfile:"Academic homepage ↗",mentorNote:"Only one 2026 mentor has been independently verified so far; the full roster will be added after confirmation.",footerLine:"Learning. Research. Discovery.",draftNote:"Website draft under review",
 courseLabel:"ANNOUNCED SUBJECT AREA",courseDesc:"Part of the advertised ADM summer-school curriculum; detailed syllabus and instructor information to be verified.",coursePending:"2026 course archive in preparation",coursePendingDesc:"Course titles, instructors and learning materials will be added after confirmation.",pageTitle:"Application Driven Mathematics | ADM"
 },
 vi:{
@@ -29,7 +29,7 @@ sourcesTitle:"Thông báo các khóa trước",
 sourcesNote:"Các thông báo này mô tả những khóa đã kết thúc, không phải lời mời tuyển sinh hiện tại.",
 announcement2024:"Thông báo chương trình năm 2024 (VINIF) ↗",
 announcement2025:"Thông báo chương trình năm 2025 (VINIF) ↗",
-diversityNote:"Số liệu tổng hợp về giới tính, vùng miền, trường đại học và ngành học sẽ được công bố theo khóa sau khi xác minh.",mentorNote:"Danh sách người hướng dẫn đã xác nhận sẽ được bổ sung theo từng khóa.",footerLine:"Học tập. Nghiên cứu. Khám phá.",draftNote:"Bản nháp website đang được xem xét",
+diversityNote:"Số liệu tổng hợp về giới tính, vùng miền, trường đại học và ngành học sẽ được công bố theo khóa sau khi xác minh.",mentorYear:"KHÓA 2026 · THÔNG TIN ĐÃ XÁC MINH",mentorInstitute:"Viện Công nghệ New Jersey (NJIT), Hoa Kỳ",mentorInterests:"Lý thuyết học máy, học tăng cường, trí tuệ nhân tạo có trách nhiệm",mentorProfile:"Trang cá nhân ↗",mentorNote:"Hiện mới xác minh độc lập được một người hướng dẫn của khóa 2026; danh sách đầy đủ sẽ được bổ sung sau khi xác nhận.",footerLine:"Học tập. Nghiên cứu. Khám phá.",draftNote:"Bản nháp website đang được xem xét",
 courseLabel:"LĨNH VỰC ĐÃ CÔNG BỐ",courseDesc:"Thuộc các chủ đề đã công bố của chương trình học hè ADM; đề cương chi tiết và giảng viên đang chờ xác minh.",coursePending:"Đang hoàn thiện danh mục khóa học 2026",coursePendingDesc:"Tên khóa học, giảng viên và tài liệu sẽ được thêm sau khi xác nhận.",pageTitle:"Application Driven Mathematics | Toán học định hướng ứng dụng"
 }
 };
