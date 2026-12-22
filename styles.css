@@ -9,3 +9,34 @@
 .hero-action-links{display:flex;flex-wrap:wrap;gap:12px 25px;align-items:center}
 .hero .camp-source{font-size:12px;font-weight:500;color:#c7ded4}
 @media(max-width:650px){.camp-notice{font-size:10px;letter-spacing:.25px}.hero-action-links{flex-direction:column;align-items:flex-start}.hero .camp-explainer{font-size:13px}}
+
+/* Cohort mentor directory */
+.mentor-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:18px 0 15px}
+.mentor-heading .minor-heading{margin:0}
+.mentor-heading span{font-size:13px;color:var(--muted)}
+.mentor-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.mentor-card{border:1px solid var(--border);border-radius:8px;background:#fff;padding:24px;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.mentor-card h4{font-size:17px;font-weight:400;margin:0 0 5px;line-height:1.45}
+.mentor-card p{font-size:13px;margin:0;color:var(--muted);line-height:1.5}
+.mentor-card .mentor-area{color:#47665f;margin:4px 0 12px}
+.mentor-card a{font-size:12px;font-weight:700;text-decoration:none;margin-top:auto}
+.mentor-card a:hover{text-decoration:underline}
+@media(max-width:850px){.mentor-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.mentor-grid{grid-template-columns:1fr}}
+
+/* Mentor cohort year selection uses the same controls as the course archive. */
+.mentor-note{font-size:12px;color:var(--muted);margin-top:15px}
+
+/* 2025 student statistics: aggregate only, no personal records. */
+.cohort-2025{margin-top:36px;background:#fff;border:1px solid var(--border);border-radius:10px;padding:28px}
+.cohort-stat-head{display:flex;align-items:center;justify-content:space-between;gap:30px;margin-bottom:18px}
+.cohort-stat-head .minor-heading{margin:6px 0 0}
+.cohort-total{display:flex;align-items:center;gap:12px}.cohort-total strong{font:400 40px "Libre Baskerville",Georgia,serif;color:var(--green)}.cohort-total span{font-size:12px;color:var(--muted);max-width:105px;line-height:1.4}
+.region-bars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:36px;row-gap:19px}.region-bar-top{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px}.region-bar-top strong{font-size:15px;white-space:nowrap}.region-bar-top small{font-size:11px;font-weight:400;color:var(--muted)}.region-track{margin-top:8px;height:9px;background:#e7f0eb;border-radius:99px;overflow:hidden}.region-track span{display:block;height:100%;background:#257c70;border-radius:99px}.cohort-method{color:var(--muted);font-size:12px;margin:18px 0 0}
+@media(max-width:700px){.region-bars{grid-template-columns:1fr}.cohort-2025{padding:19px}.cohort-stat-head{align-items:flex-start}.cohort-total strong{font-size:31px}}
+
+/* Participant counts by cohort. */
+.cohort-counts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 9px}.cohort-counts dt{font-size:12px;color:var(--muted)}.cohort-counts dd{margin:0;font:400 32px "Libre Baskerville",Georgia,serif;color:#1c6559}
+
+/* PhD admissions supplied by ADM, grouped by programme cohort. */
+.phd-intro{margin:0;color:var(--muted);font-size:14px}.phd-cohorts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start;margin-top:22px}.phd-cohort{min-width:0;background:#fff;border:1px solid var(--border);border-radius:9px;padding:24px}.phd-table{border-collapse:collapse;width:100%;table-layout:fixed;font-size:13px;line-height:1.55}.phd-table caption{text-align:left;padding-bottom:20px;font:400 18px/1.5 "Libre Baskerville",Georgia,serif;color:var(--navy)}.phd-table th,.phd-table td{text-align:left;vertical-align:top;padding:12px 0;border-bottom:1px solid var(--border);overflow-wrap:anywhere}.phd-table th:first-child{width:43%;padding-right:16px}.phd-table thead th{font-size:11px;font-weight:700;color:var(--muted);padding-top:0}.phd-table tbody th{font-weight:500}.phd-table tbody tr:last-child th,.phd-table tbody tr:last-child td{border-bottom:0}.phd-institution{display:block;font-weight:500}.phd-field,.phd-offer-year{display:block;margin-top:4px;color:var(--muted);font-size:12px}@media(max-width:850px){.phd-cohorts{grid-template-columns:1fr}}@media(max-width:450px){.phd-cohort{padding:18px}.phd-table th:first-child{width:42%;padding-right:12px}}
